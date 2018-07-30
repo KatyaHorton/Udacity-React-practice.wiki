@@ -10,4 +10,4 @@
 
 * [Functional components](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Functional-Components)
 
-• [State in React Components](https://github.com/KatyaHorton/Udacity-React-practice/wiki/States-in-React-Components)
+* [States in React Components](https://github.com/KatyaHorton/Udacity-React-practice/wiki/States-in-React-Components)
