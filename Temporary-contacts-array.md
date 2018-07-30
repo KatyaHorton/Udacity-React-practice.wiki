@@ -82,7 +82,7 @@ That is required so React will keep track of the changes in list's items.
         {this.props.contacts.map((contact) => (
          <li key={contact.id} className='contact-list-item'>
           <div className='contact-avatar' style={{
-            backgroundImage: `url(${contact.avatar})`
+            backgroundImage: `url(${contact.avatarURL})`
           }}/>
           <div className='contact-details'>
             <p>{contact.name}</p>
