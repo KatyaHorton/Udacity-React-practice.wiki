@@ -1,0 +1,1 @@
+Type checking a Component's Props  with ```PropsTypes```
