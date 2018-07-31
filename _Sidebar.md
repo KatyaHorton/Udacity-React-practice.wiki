@@ -14,4 +14,5 @@
 
 * [Type checking a Component's Props](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Type-checking-a-Component's-Props) 
 
-**Controlled Components**
+**Controlled Components**(https://github.com/KatyaHorton/Udacity-React-practice/wiki/Type-checking-a-Component's-Props) 
+
