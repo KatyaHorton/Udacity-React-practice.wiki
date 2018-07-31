@@ -34,5 +34,51 @@ To let React know about the ```contacts``` array we need to move it to a specifi
 
 We can add a state with ```contacts``` in it, so each time the ```state``` changes React will be aware of that change and change the UI accordingly.
 
+### Adding ```state``` property to our ```App class```:
 
+```Javascript
+
+class App extends Component {
+  state = {
+   contacts: [
+    {
+    "id": "ryan",
+    "name": "Ryan Florence",
+    "email": "ryan@reacttraining.com",
+    "avatarURL": "http://localhost:5001/ryan.jpg"
+  },
+  {
+    "id": "michael",
+    "name": "Michael Jackson",
+    "email": "michael@reacttraining.com",
+    "avatarURL": "http://localhost:5001/michael.jpg"
+  },
+  {
+    "id": "tyler",
+    "name": "Tyler McGinnis",
+    "email": "tyler@reacttraining.com",
+    "avatarURL": "http://localhost:5001/tyler.jpg"
+  }
+]
+}
+  render() {
+   return(
+    <div>
+     <ListContacts contacts={this.state.contacts}>
+    </div>
+)
+}
+}
+```
+#### Now our ```App``` copmponent manges that piece of state.
+**Note:** do not initialise ```state``` with ```props```
+
+
+We don't pass the ```contacts``` array. 
+
+We access the ```state``` property from-inside of a component. 
+
+## Rule: 
+
+If you use a piece of state in order to render some UI - the state should live inside a component somewhere. 
   
