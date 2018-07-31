@@ -35,16 +35,57 @@ when ```setState()``` invoked, React, by default will re-render the entire appli
 
 ----------------------
 
-### Delete contacts from contacts array: 
+### Deleting contacts from contacts array
+#### Note: 
+- the state we want to modify, ```contacts``` state in living inside the **App.js** file (inside and ```App``` component)
+- delete button is living inside the **ContactList.js** file (inside ```ContactList``` component)
 
-****
-****
-****
-****
-****
-****
-****
-****
-****
-****
 
+**1.**
+
+Inside an ```App``` component, we create a function (```removeContact()```)which will be invoked each time when delete button is clicked, and will be responsible for updating our state.
+
+
+```Javascript
+removeContact = (contact) => {
+this.setState((state) => ({
+  ...
+}))
+}
+```
+
+**2.**
+
+In order to access the ```removeContact()``` function, created in the ```App``` component from the ```ContactList``` component we:
+- add (in the **App.js** file) a new property/attribute for the ```ContactList``` component (```<ContactList onDeleteContact={ }/>```)
+- pass our ```removeContact()``` function as a value to the ```onDeleteContact``` property of ```ListContacts``` component
+```Javascript
+<ContactList onDeleteContact={this.removeContact}/>
+```
+
+**3.**
+
+We *hook* our ```onDeleteContact``` prop to the delete button in the ```ListContcats``` component
+```Javascript
+<button onClick={() => props.onDeleteContcat(contcat) }>
+</button>
+```
+
+**4.**
+
+When the delete button is clicked, it will be passed a specific ```contact``` from our ```contacts``` array (depending on which contact is clicked, of course)
+
+
+**5.**
+
+And that clicked ```contact``` (which is clicked on to be deleted) will appear as an argument to ```onDeleteContact``` function in **App.js** file, so the ```onDeleteContact``` function will be invoked and update the curent state: 
+- use the setState method, which will be passed a function, with current state as an argument
+- filter out ```state.contacts``` based on the ids of the contact which was clicked and other contacts' ids (which were not clicked and should stay in the array)
+- using setState method will re-render the application and merge the previous state with the new one
+```Javascript
+removeContact = (contact) => {
+this.setState((state) => ({
+  contacts: state.contacts.filter((c) => c.id !== contact.id)
+}))
+}
+```
