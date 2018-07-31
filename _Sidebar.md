@@ -13,3 +13,5 @@
 * [Updating State (setState)](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Updating-state-in-a-Component)
 
 * [Type checking a Component's Props](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Type-checking-a-Component's-Props) 
+
+**Controlled Components**
