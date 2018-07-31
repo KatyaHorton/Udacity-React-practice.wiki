@@ -4,7 +4,7 @@
 
 **State Management**
 
-[Pass data with Props](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Pass-data-with-Props)
+[Props and State methods]
 
 * [Temporary contacts array](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Temporary-contacts-array)
 
