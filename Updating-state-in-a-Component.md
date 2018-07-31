@@ -89,3 +89,9 @@ this.setState((state) => ({
 }))
 }
 ```
+
+
+
+###Note:
+- when ```setState()``` called, component calls ```render()``` with a new state
+- state updates can be asyncronous (```setState()``` can accept a function with a previous state as it's first argument )
