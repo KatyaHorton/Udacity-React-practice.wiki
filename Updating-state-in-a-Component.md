@@ -39,4 +39,12 @@ when ```setState()``` invoked, React, by default will re-render the entire appli
 
 ****
 ****
+****
+****
+****
+****
+****
+****
+****
+****
 
