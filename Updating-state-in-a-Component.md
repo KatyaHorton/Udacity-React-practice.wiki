@@ -11,9 +11,9 @@ this.setState((prevState) => ({
  count: prevState.count + 1
 }))
 ```
-**object returned from a function** will be **merged** with the previous(current) state, and create anew state.
+**object returned from a function** will be **merged** with the previous(current) state, and create a new state.
 
-Use functional ```setState()``` when  the new state will **DEPENDS** on the previous state.
+Pass ```setState()``` and object when the new state **DEPENDS** on the previous state.
 
 **2.** Pass ```serState()``` an object:
 
@@ -37,13 +37,13 @@ when ```setState()``` invoked, React, by default will re-render the entire appli
 
 ### Deleting contacts from contacts array
 #### Note: 
-- the state we want to modify, ```contacts``` state in living inside the **App.js** file (inside and ```App``` component)
+- the state we want to modify, ```contacts``` state is living inside the **App.js** file (inside the ```App``` component)
 - delete button is living inside the **ContactList.js** file (inside ```ContactList``` component)
 
 
 **1.**
 
-Inside an ```App``` component, we create a function (```removeContact()```)which will be invoked each time when delete button is clicked, and will be responsible for updating our state.
+Inside an ```App``` component, we create a function (```removeContact()```) which will be invoked each time when delete button is clicked, and will be responsible for updating our state.
 
 
 ```Javascript
@@ -57,17 +57,17 @@ this.setState((state) => ({
 **2.**
 
 In order to access the ```removeContact()``` function, created in the ```App``` component from the ```ContactList``` component we:
-- add (in the **App.js** file) a new property/attribute for the ```ContactList``` component (```<ContactList onDeleteContact={ }/>```)
+- add (in the **App.js** file) a new property/attribute for the ```ContactList``` component (```<ContactList onDeleteContact={ } />```)
 - pass our ```removeContact()``` function as a value to the ```onDeleteContact``` property of ```ListContacts``` component
 ```Javascript
-<ContactList onDeleteContact={this.removeContact}/>
+<ContactList onDeleteContact={this.removeContact} />
 ```
 
 **3.**
 
 We *hook* our ```onDeleteContact``` prop to the delete button in the ```ListContcats``` component
 ```Javascript
-<button onClick={() => props.onDeleteContcat(contcat) }>
+<button onClick={() => this.props.onDeleteContcat(contcat) }>
 </button>
 ```
 
