@@ -9,3 +9,5 @@
 * [Functional components](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Functional-Components)
 
 * [States in React Components](https://github.com/KatyaHorton/Udacity-React-practice/wiki/States-in-React-Components)
+
+* [Updating State (setState)](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Updating-state-in-a-Component)
