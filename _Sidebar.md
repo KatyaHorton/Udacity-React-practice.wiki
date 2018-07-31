@@ -16,3 +16,4 @@
 
 [Controlled Components](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Controlled-components)
 
+* [Search input section](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Search-input-section)
