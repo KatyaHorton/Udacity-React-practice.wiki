@@ -18,3 +18,5 @@
 
 * [Search input section](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Search-input-section)
 * [Displaying Contact's Count](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Displaying-Contacts-Count)
+
+[Lifecycle events](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Lifecycle-events)
