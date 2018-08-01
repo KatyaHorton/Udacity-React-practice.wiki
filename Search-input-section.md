@@ -17,3 +17,32 @@ Ways of thinking about forms in React:
 
 ## Creating ```query``` state
 
+
+# EUREKA (BINGO/CRACKED IT)!!! 
+## The reason they are called Controlled Components is because the React is controlling the state of the FORM!
+## The source of truth for the form state lives inside of a component's state, rather than inside of the DOM.
+
+```Javascript
+class NameForm extends React.Component {
+ state = {  email: '' }
+ handleChange = (event) => 
+  this.setState({email: event.target.value })
+ render () {
+  return (
+   <form>
+    <input type='text' value={this.state.email}>
+   </form>
+)}}
+```
+
+### We can update the state in the input field only if we update the email property of the component state :) 
+If we want the input field to change we can create a handleChange method that ```setState()``` to update the email address:
+- if input field changes 
+- we call ```handleChange()``` method by passing it to the ```onChange``` attribute. 
+
+
+
+
+
+
+
