@@ -245,7 +245,7 @@ Sort contacts by name (```sortBy```)
 
 ```Javascript
 render() {
- const { contacts, onDeleteContact} = this.props
+ const { contacts, onDeleteContact } = this.props
  const { query } = this.state
 }
 ```
