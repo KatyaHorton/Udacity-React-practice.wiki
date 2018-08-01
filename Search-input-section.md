@@ -239,5 +239,14 @@ Sort contacts by name (```sortBy```)
  showingContacts.sort(sortBy('name'))
 ```
 
+--------
 
+### To make code cleaner, you can create variables to store your props and state:
 
+```Javascript
+render() {
+ const { contacts, onDeleteContact} = this.props
+ const { query } = this.state
+}
+```
+In order not to type each type ```this.state.query```, we now can type ```query```
