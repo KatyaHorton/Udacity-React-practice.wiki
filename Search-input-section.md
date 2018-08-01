@@ -138,7 +138,7 @@ npm install --save escape-string-regexp sort-by
 - import packages
 
 ```Javascript
- import escapeRegexp from 'escape-string-regexp' 
+ import escapeRegExp from 'escape-string-regexp' 
  import sortBy from 'sort-by'
 ```
 
