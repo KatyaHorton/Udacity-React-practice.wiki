@@ -28,3 +28,5 @@
 * [Dynamically Render Pages (- without React Router -)](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Dynamically-Render-Pages-(--without--React-Router--))
 
 * [The BrowserRouter Component](https://github.com/KatyaHorton/Udacity-React-practice/wiki/The-BrowserRouter-Component)
+
+8 [The Link Component](https://github.com/KatyaHorton/Udacity-React-practice/wiki/The-Link-Component)
