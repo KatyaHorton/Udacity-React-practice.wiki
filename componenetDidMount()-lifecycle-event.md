@@ -49,22 +49,31 @@ Add a lifecycle event to our component in which we should make an API request :
 
 ```Javascript
 //this function is going to invoked by react whenever that component is mounted to the view
-componentDidMount(
+componentDidMount(){
 //calling ContactsAPI.getAll() will return us a promise
-!!! different thing in my app as I didnt store contacts as a separate var
  ContactsAPI.getAll().then((contacts) => {
   this.setState({contacts: contacts})
-})  
-) 
+})}
 
 ```
 
-**4.**
+----------------------
+
+## Remove contacts also from server with API request: 
+
+**1.**
+
+In our remove function we are updating out local state, but we also should make the request to an API:
 
 ```Javascript
+removeContact = (contact) => {
+ this.setState((state) => ({
+  contacts: state.contacts.filter((c) => c.id !== contact.id)
+}))
+// API request
+ ContactsAPI.remove(contact)
+}
 ```
 
-**5.**
 
-```Javascript
-```
+
