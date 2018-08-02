@@ -29,4 +29,4 @@
 
 * [The BrowserRouter Component](https://github.com/KatyaHorton/Udacity-React-practice/wiki/The-BrowserRouter-Component)
 
-8 [The Link Component](https://github.com/KatyaHorton/Udacity-React-practice/wiki/The-Link-Component)
+* [The Link Component](https://github.com/KatyaHorton/Udacity-React-practice/wiki/The-Link-Component)
