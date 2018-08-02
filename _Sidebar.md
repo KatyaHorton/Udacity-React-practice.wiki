@@ -24,3 +24,5 @@
 * [Lifecycle event: componentDidMount() ](https://github.com/KatyaHorton/Udacity-React-practice/wiki/componenetDidMount()-lifecycle-event)
 
 [Single page apps, REACT ROUTER](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Single-Page-Apps,-REACT-ROUTER)
+
+* [Dynamically Render Pages (- without React Router -)](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Dynamically-Render-Pages-(--without--React-Router--))
