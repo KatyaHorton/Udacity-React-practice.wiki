@@ -96,33 +96,3 @@ onClick={this.props.onNavigate}}
 ```
 
 Which means we click t he button => it call the function => the function changes the state => when the state changes we will switch to the create screen.
-
-**7**
-
-```Javascript
-
-```
-
-**8**
-
-```Javascript
-
-```
-
-**9**
-
-```Javascript
-
-```
-
-**10**
-
-```Javascript
-
-```
-
-**11**
-
-```Javascript
-
-```
