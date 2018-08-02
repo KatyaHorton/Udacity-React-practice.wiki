@@ -20,3 +20,5 @@
 * [Displaying Contact's Count](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Displaying-Contacts-Count)
 
 [Lifecycle events](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Lifecycle-events)
+
+*[componentDidMount() lifecycle event](https://github.com/KatyaHorton/Udacity-React-practice/wiki/componenetDidMount()-lifecycle-event)
