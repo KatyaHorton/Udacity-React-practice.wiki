@@ -30,3 +30,5 @@
 * [The BrowserRouter Component](https://github.com/KatyaHorton/Udacity-React-practice/wiki/The-BrowserRouter-Component)
 
 * [The Link Component](https://github.com/KatyaHorton/Udacity-React-practice/wiki/The-Link-Component)
+
+* [The Route Component]()
