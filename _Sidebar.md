@@ -21,4 +21,4 @@
 
 [Lifecycle events](https://github.com/KatyaHorton/Udacity-React-practice/wiki/Lifecycle-events)
 
-* [componentDidMount() lifecycle event](https://github.com/KatyaHorton/Udacity-React-practice/wiki/componenetDidMount()-lifecycle-event)
+* [Lifecycle event: componentDidMount() ](https://github.com/KatyaHorton/Udacity-React-practice/wiki/componenetDidMount()-lifecycle-event)
