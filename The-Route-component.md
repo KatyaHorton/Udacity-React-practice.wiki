@@ -18,7 +18,7 @@ the route will do the same, but with checking the URL (*that means the back butt
 Import Route component to **App.js**
 
 ```Javascript
-import { Route } from 'react-rauter-dom'
+import { Route } from 'react-router-dom'
 ```
 
 **2**
